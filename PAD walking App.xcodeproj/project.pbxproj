@@ -1,0 +1,624 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ED8997DC2EDC842900446823 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8997DB2EDC842900446823 /* ContentView.swift */; };
+		ED8997DE2EDC842900446823 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8997DD2EDC842900446823 /* Item.swift */; };
+		ED8997E02EDC843400446823 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED8997DF2EDC843400446823 /* Assets.xcassets */; };
+		ED8997E42EDC843400446823 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED8997E32EDC843400446823 /* Preview Assets.xcassets */; };
+		ED8997EE2EDC843800446823 /* PAD_walking_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8997ED2EDC843800446823 /* PAD_walking_AppTests.swift */; };
+		ED8997F82EDC843800446823 /* PAD_walking_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8997F72EDC843800446823 /* PAD_walking_AppUITests.swift */; };
+		ED8997FA2EDC843800446823 /* PAD_walking_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8997F92EDC843800446823 /* PAD_walking_AppUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ED8997EA2EDC843700446823 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED8997CE2EDC842800446823 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED8997D52EDC842800446823;
+			remoteInfo = "PAD walking App";
+		};
+		ED8997F42EDC843800446823 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED8997CE2EDC842800446823 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED8997D52EDC842800446823;
+			remoteInfo = "PAD walking App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ED8997D62EDC842900446823 /* PAD walking App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PAD walking App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED8997DB2EDC842900446823 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		ED8997DD2EDC842900446823 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		ED8997DF2EDC843400446823 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ED8997E12EDC843400446823 /* PAD_walking_App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PAD_walking_App.entitlements; sourceTree = "<group>"; };
+		ED8997E32EDC843400446823 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		ED8997E92EDC843700446823 /* PAD walking AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "PAD walking AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED8997ED2EDC843800446823 /* PAD_walking_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PAD_walking_AppTests.swift; sourceTree = "<group>"; };
+		ED8997F32EDC843800446823 /* PAD walking AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "PAD walking AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED8997F72EDC843800446823 /* PAD_walking_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PAD_walking_AppUITests.swift; sourceTree = "<group>"; };
+		ED8997F92EDC843800446823 /* PAD_walking_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PAD_walking_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ED8997D32EDC842800446823 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8997E62EDC843700446823 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8997F02EDC843800446823 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ED8997CD2EDC842800446823 = {
+			isa = PBXGroup;
+			children = (
+				ED8997D82EDC842900446823 /* PAD walking App */,
+				ED8997EC2EDC843700446823 /* PAD walking AppTests */,
+				ED8997F62EDC843800446823 /* PAD walking AppUITests */,
+				ED8997D72EDC842900446823 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ED8997D72EDC842900446823 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED8997D62EDC842900446823 /* PAD walking App.app */,
+				ED8997E92EDC843700446823 /* PAD walking AppTests.xctest */,
+				ED8997F32EDC843800446823 /* PAD walking AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ED8997D82EDC842900446823 /* PAD walking App */ = {
+			isa = PBXGroup;
+			children = (
+				ED8997DB2EDC842900446823 /* ContentView.swift */,
+				ED8997DD2EDC842900446823 /* Item.swift */,
+				ED8997DF2EDC843400446823 /* Assets.xcassets */,
+				ED8997E12EDC843400446823 /* PAD_walking_App.entitlements */,
+				ED8997E22EDC843400446823 /* Preview Content */,
+			);
+			path = "PAD walking App";
+			sourceTree = "<group>";
+		};
+		ED8997E22EDC843400446823 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				ED8997E32EDC843400446823 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		ED8997EC2EDC843700446823 /* PAD walking AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				ED8997ED2EDC843800446823 /* PAD_walking_AppTests.swift */,
+			);
+			path = "PAD walking AppTests";
+			sourceTree = "<group>";
+		};
+		ED8997F62EDC843800446823 /* PAD walking AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				ED8997F72EDC843800446823 /* PAD_walking_AppUITests.swift */,
+				ED8997F92EDC843800446823 /* PAD_walking_AppUITestsLaunchTests.swift */,
+			);
+			path = "PAD walking AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ED8997D52EDC842800446823 /* PAD walking App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED8997FD2EDC843800446823 /* Build configuration list for PBXNativeTarget "PAD walking App" */;
+			buildPhases = (
+				ED8997D22EDC842800446823 /* Sources */,
+				ED8997D32EDC842800446823 /* Frameworks */,
+				ED8997D42EDC842800446823 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PAD walking App";
+			productName = "PAD walking App";
+			productReference = ED8997D62EDC842900446823 /* PAD walking App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ED8997E82EDC843700446823 /* PAD walking AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED8998002EDC843800446823 /* Build configuration list for PBXNativeTarget "PAD walking AppTests" */;
+			buildPhases = (
+				ED8997E52EDC843700446823 /* Sources */,
+				ED8997E62EDC843700446823 /* Frameworks */,
+				ED8997E72EDC843700446823 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED8997EB2EDC843700446823 /* PBXTargetDependency */,
+			);
+			name = "PAD walking AppTests";
+			productName = "PAD walking AppTests";
+			productReference = ED8997E92EDC843700446823 /* PAD walking AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ED8997F22EDC843800446823 /* PAD walking AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED8998032EDC843800446823 /* Build configuration list for PBXNativeTarget "PAD walking AppUITests" */;
+			buildPhases = (
+				ED8997EF2EDC843800446823 /* Sources */,
+				ED8997F02EDC843800446823 /* Frameworks */,
+				ED8997F12EDC843800446823 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED8997F52EDC843800446823 /* PBXTargetDependency */,
+			);
+			name = "PAD walking AppUITests";
+			productName = "PAD walking AppUITests";
+			productReference = ED8997F32EDC843800446823 /* PAD walking AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED8997CE2EDC842800446823 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					ED8997D52EDC842800446823 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					ED8997E82EDC843700446823 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = ED8997D52EDC842800446823;
+					};
+					ED8997F22EDC843800446823 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = ED8997D52EDC842800446823;
+					};
+				};
+			};
+			buildConfigurationList = ED8997D12EDC842800446823 /* Build configuration list for PBXProject "PAD walking App" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ED8997CD2EDC842800446823;
+			productRefGroup = ED8997D72EDC842900446823 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ED8997D52EDC842800446823 /* PAD walking App */,
+				ED8997E82EDC843700446823 /* PAD walking AppTests */,
+				ED8997F22EDC843800446823 /* PAD walking AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ED8997D42EDC842800446823 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED8997E42EDC843400446823 /* Preview Assets.xcassets in Resources */,
+				ED8997E02EDC843400446823 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8997E72EDC843700446823 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8997F12EDC843800446823 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ED8997D22EDC842800446823 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED8997DC2EDC842900446823 /* ContentView.swift in Sources */,
+				ED8997DE2EDC842900446823 /* Item.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8997E52EDC843700446823 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED8997EE2EDC843800446823 /* PAD_walking_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8997EF2EDC843800446823 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED8997FA2EDC843800446823 /* PAD_walking_AppUITestsLaunchTests.swift in Sources */,
+				ED8997F82EDC843800446823 /* PAD_walking_AppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ED8997EB2EDC843700446823 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED8997D52EDC842800446823 /* PAD walking App */;
+			targetProxy = ED8997EA2EDC843700446823 /* PBXContainerItemProxy */;
+		};
+		ED8997F52EDC843800446823 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED8997D52EDC842800446823 /* PAD walking App */;
+			targetProxy = ED8997F42EDC843800446823 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ED8997FB2EDC843800446823 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		ED8997FC2EDC843800446823 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		ED8997FE2EDC843800446823 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "PAD walking App/PAD_walking_App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PAD walking App/Preview Content\"";
+				DEVELOPMENT_TEAM = UCPK285CQT;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMotionUsageDescription = "";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Welshveins.PAD-walking-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ED8997FF2EDC843800446823 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "PAD walking App/PAD_walking_App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PAD walking App/Preview Content\"";
+				DEVELOPMENT_TEAM = UCPK285CQT;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMotionUsageDescription = "";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Welshveins.PAD-walking-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ED8998012EDC843800446823 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UCPK285CQT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Welshveins.PAD-walking-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PAD walking App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PAD walking App";
+			};
+			name = Debug;
+		};
+		ED8998022EDC843800446823 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UCPK285CQT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Welshveins.PAD-walking-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PAD walking App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PAD walking App";
+			};
+			name = Release;
+		};
+		ED8998042EDC843800446823 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UCPK285CQT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Welshveins.PAD-walking-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "PAD walking App";
+			};
+			name = Debug;
+		};
+		ED8998052EDC843800446823 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UCPK285CQT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Welshveins.PAD-walking-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "PAD walking App";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ED8997D12EDC842800446823 /* Build configuration list for PBXProject "PAD walking App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8997FB2EDC843800446823 /* Debug */,
+				ED8997FC2EDC843800446823 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED8997FD2EDC843800446823 /* Build configuration list for PBXNativeTarget "PAD walking App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8997FE2EDC843800446823 /* Debug */,
+				ED8997FF2EDC843800446823 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED8998002EDC843800446823 /* Build configuration list for PBXNativeTarget "PAD walking AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8998012EDC843800446823 /* Debug */,
+				ED8998022EDC843800446823 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED8998032EDC843800446823 /* Build configuration list for PBXNativeTarget "PAD walking AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8998042EDC843800446823 /* Debug */,
+				ED8998052EDC843800446823 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ED8997CE2EDC842800446823 /* Project object */;
+}
